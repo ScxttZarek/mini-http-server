@@ -1,9 +1,19 @@
+<div align="center">
+
+<img src="https://img.shields.io/badge/Backend%20%C2%B7%20HTTP-F97316?style=for-the-badge" alt="Backend · HTTP">
+
 # Mini HTTP Server
+
+**Servidor HTTP embutido em Java com arquivos estáticos e endpoint de status.**
 
 [![Java](https://img.shields.io/badge/Java-17-blue)](https://adoptium.net/)
 [![Maven](https://img.shields.io/badge/Maven-3.9.6-red)](https://maven.apache.org/)
 
-Servidor HTTP embutido em Java com suporte a arquivos estáticos e endpoint JSON.
+[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/mini-http-server)
+
+</div>
+
+---
 
 ## 🚀 Funcionalidades
 
@@ -35,3 +45,7 @@ Acesse `http://localhost:8080` para ver arquivos estáticos e `http://localhost:
 ## 📄 Licença
 
 MIT
+
+---
+
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
